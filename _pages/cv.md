@@ -46,7 +46,7 @@ redirect_from:
 
 # Experience
 
-## 2021 – Present: Post-doctoral Research Associate
+## 2021 – 2026: Post-doctoral Research Associate
 
 * Argonne National Laboratory, Cosmological Physics and Advanced Computing group
 * Developed neural networks generating synthetic 3D datasets from TB-scale simulations, enabling physically consistent predictions **four orders of magnitude faster** than traditional methods
